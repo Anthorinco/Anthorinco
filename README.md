@@ -1,44 +1,36 @@
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=soft&color=8CB369&height=150&section=header&text=Anthoni%20Carvalho&fontSize=60&fontAlignY=50&animation=fadeIn" />
+<a href="https://anthonidev-portfolio.vercel.app/"><img src="./assets/anthoni.svg" width="100%" alt="Anthoni Carvalho — Desenvolvedor Full Stack de Sergipe, Brasil. Abrir portfólio." /></a>
 
-  <h3>🚀 Desenvolvedor Front-End focado em Interfaces de Alta Conversão</h3>
+<p align="center">
+  <a href="https://anthonidev-portfolio.vercel.app/"><strong>Portfólio ↗</strong></a> &nbsp; · &nbsp;
+  <a href="https://agendaja.hubb7.com"><strong>AgendaJá ↗</strong></a> &nbsp; · &nbsp;
+  <a href="https://github.com/Anthorinco?tab=repositories"><strong>Repositórios ↗</strong></a>
+</p>
 
-  <a href="https://anthonidev-portfolio.vercel.app/" target="_blank">
-    <img src="https://img.shields.io/badge/VISITE_MEU_PORTFOLIO-8CB369?style=for-the-badge&logo=vercel&logoColor=black" alt="Portfólio" />
-  </a>
-</div>
+## Opa, sou o Anthoni 👋
 
----
+Sou **desenvolvedor full stack** de Lagarto, Sergipe. Crio produtos SaaS, sites e automações. Gosto de cuidar tanto da interação que dura meio segundo na tela quanto do que acontece no servidor depois do clique.
 
-<table border="0">
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🎯 Sobre Mim</h3>
-      <ul>
-        <li>🎓 <b>Estudante Autodidata</b> de Programação</li>
-        <li>🛠️ Especialista em <b>Landing Pages Premium</b></li>
-        <li>⚡ Criando com <b>Next.js</b> e <b>Framer Motion</b></li>
-        <li>📍 Lagarto, Sergipe, Brasil</li>
-      </ul>
-      <h3>🛠️ Tecnologias</h3>
-      <img src="https://img.shields.io/badge/React-20232a?style=flat-square&logo=react&logoColor=61dafb" />
-      <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" />
-      <img src="https://img.shields.io/badge/TypeScript-007acc?style=flat-square&logo=typescript&logoColor=white" />
-      <img src="https://img.shields.io/badge/Tailwind_CSS-38b2ac?style=flat-square&logo=tailwind-css&logoColor=white" />
-    </td>
-    <td width="50%" valign="top">
-      <h3>📊 GitHub Stats</h3>
-      <img src="https://github-stats-extended.vercel.app/api?username=Anthorinco&show_icons=true&theme=dracula&hide_border=true&bg_color=0a0a0a&title_color=8CB369&icon_color=8CB369&text_color=a1a1aa&include_all_commits=true&count_private=true" width="100%" />
-    </td>
-  </tr>
-</table>
+No [**AgendaJá**](https://agendaja.hubb7.com), por exemplo, o cliente escolhe um horário e o profissional decide se confirma o pedido. Trabalho na tela de agendamento, nas regras de disponibilidade, no banco de dados e na integração com o WhatsApp.
 
----
+Também uso código pra criar movimento. Faço vídeos com **React e Remotion** e já [coloquei um cubo pra girar](https://github.com/Anthorinco/3D-Software-Engine-in-Typescript) projetando os vértices em um canvas com TypeScript.
 
-<div align="center">
-  <h3>💻 Linguagens mais utilizadas</h3>
-  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=Anthorinco&layout=compact&theme=dracula&hide_border=true&bg_color=0a0a0a&title_color=8CB369&text_color=a1a1aa" />
+### Outros projetos
 
-  <br />
-  <br />
-</div>
+- [**Habit Tracker**](https://habittracker-eight-henna.vercel.app/) — hábitos, prioridades e notas na mesma tela.
+- [**Cerimonial Seletto**](https://cerimonial-seletto.vercel.app/) — site para conhecer o trabalho da equipe e entrar em contato.
+- **Sistemas para equipes** — fluxos de aprovação de conteúdo, gestão de propostas e coleta de avaliações.
+
+### Ferramentas que uso
+
+| Área | Tecnologias |
+| :--- | :--- |
+| Interfaces | TypeScript · React · Next.js · Tailwind CSS |
+| APIs e dados | Node.js · Express · PostgreSQL · Prisma |
+| Integrações e automação | Webhooks · WhatsApp · GitHub Actions |
+| Animação e vídeo | Framer Motion · Remotion · Canvas |
+
+### Atividade no GitHub
+
+<img src="./assets/atividade.svg" width="100%" alt="Commits e contribuições dos últimos 12 meses, atividade semanal e linguagens principais dos repositórios públicos sem forks." />
+
+<sub>O gráfico mostra contribuições por semana. Os números ao lado das linguagens indicam quantos repositórios públicos usam cada uma como linguagem principal, sem contar forks.</sub>
