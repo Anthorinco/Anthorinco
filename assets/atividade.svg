@@ -1,10 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="270" viewBox="0 0 1200 270">
-<title>Atividade de Anthorinco nos últimos 12 meses até 31/12/2026</title>
+<title>Atividade de Anthorinco nos últimos 12 meses até 01/01/2027</title>
 <rect width="1200" height="270" rx="24" fill="#100e1b"/>
 <g font-family="monospace" font-size="20" fill="#d6cfee">
 <text x="46" y="48" fill="#c0ff56">ÚLTIMOS 12 MESES</text>
 <text x="445" y="48">CONTRIBUIÇÕES POR SEMANA</text>
-<text x="1150" y="48" text-anchor="end">31/12/2026</text>
+<text x="1150" y="48" text-anchor="end">01/01/2027</text>
 <text x="44" y="130" font-size="68" font-weight="bold" fill="#f9f8ff">523</text>
 <text x="46" y="165">commits</text>
 <text x="233" y="130" font-size="68" font-weight="bold" fill="#c3aaff">636</text>
